@@ -1,0 +1,3 @@
+interface:
+  display_name: "Swarm Reviewer"
+  short_description: "Check a worker’s changes against acceptance criteria"

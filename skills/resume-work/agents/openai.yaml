@@ -1,0 +1,3 @@
+interface:
+  display_name: "Resume"
+  short_description: "Recover a local task from its history and current state"

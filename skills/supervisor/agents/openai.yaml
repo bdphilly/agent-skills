@@ -1,0 +1,3 @@
+interface:
+  display_name: "Swarm Supervisor"
+  short_description: "Coordinate workers, check progress and route reviews"

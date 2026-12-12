@@ -1,0 +1,14 @@
+{
+  "name": "agent-presets",
+  "description": "Work-mode presets and skills shared between Codex and Claude Code.",
+  "owner": {
+    "name": "Bryan Phillips"
+  },
+  "plugins": [
+    {
+      "name": "agent-presets",
+      "source": "./",
+      "description": "Autonomous, swarm, backlog, deep review, council and resume presets plus seven reusable skills."
+    }
+  ]
+}

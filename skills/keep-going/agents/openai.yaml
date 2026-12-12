@@ -1,0 +1,3 @@
+interface:
+  display_name: "Keep Going"
+  short_description: "Finish a scoped queue of work in one Codex session"

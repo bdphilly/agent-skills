@@ -1,0 +1,3 @@
+interface:
+  display_name: "Deep Review"
+  short_description: "Verify local changes with bounded Sol review rounds"

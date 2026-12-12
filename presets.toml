@@ -1,0 +1,18 @@
+[tui.presets.1]
+label = "Autonomous mode"
+input = "/goal $keep-going Continue working on the current objective until fully complete and verified. Resolve blockers independently and keep progressing without waiting for me."
+[tui.presets.2]
+label = "Swarm mode"
+input = "/goal $supervisor Launch three subagents to accomplish the current objective. Delegate, review, verify and continuously assign work until complete."
+[tui.presets.3]
+label = "Backlog mode"
+input = "/goal $supervisor Launch three subagents and continuously work through the highest-priority actionable Beads issues. Verify every change and independently review completed work. Local changes only."
+[tui.presets.4]
+label = "Deep Review"
+input = "/goal $deep-review Review the current local change with one independent GPT Sol subagent if available. Fix verified defects in scope, rerun checks and re-review for up to three rounds. Local changes only."
+[tui.presets.5]
+label = "Council"
+input = "$council Launch up to three independent read-only subagents to evaluate the current change or design. Check their evidence, resolve disagreements and recommend a course of action. Do not edit or publish."
+[tui.presets.6]
+label = "Resume"
+input = "/goal $resume-work Recover the last unfinished objective from this thread, local changes and Beads when available. Recheck ownership and progress, then continue that task through verification. Local changes only."

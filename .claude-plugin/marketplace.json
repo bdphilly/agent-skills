@@ -8,7 +8,7 @@
     {
       "name": "agent-presets",
       "source": "./",
-      "description": "Autonomous, swarm, backlog, deep review, council and resume presets plus seven reusable skills."
+      "description": "Autonomous, swarm, backlog, deep review, council, resume and Find 10x presets plus seven reusable skills."
     }
   ]
 }

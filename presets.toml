@@ -16,3 +16,6 @@ input = "$council Launch up to three independent read-only subagents to evaluate
 [tui.presets.6]
 label = "Resume"
 input = "/goal $resume-work Recover the last unfinished objective from this thread, local changes and Beads when available. Recheck ownership and progress, then continue that task through verification. Local changes only."
+[tui.presets.7]
+label = "Find 10x"
+input = "Hey my really cracked engineering friend had a look at what we're doing here and told me there was like a 10x improvement in runtime speed and I just can't find it. Can you help? Treat 10x as a hypothesis. Profile a representative workload, look for the biggest source of avoidable work, and explain what you find. Verify any claimed speedup with comparable before-and-after timings and equivalent results. Label untested ideas as estimates."

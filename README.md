@@ -1,6 +1,6 @@
 # Agent presets
 
-Six work modes and seven reusable skills that work in both **Codex** and **Claude Code**. The repo holds no account data or project history.
+Seven work modes and seven reusable skills that work in both **Codex** and **Claude Code**. The repo holds no account data or project history.
 
 | # | Mode | Codex | Claude Code | Behavior |
 | --- | --- | --- | --- | --- |
@@ -10,6 +10,9 @@ Six work modes and seven reusable skills that work in both **Codex** and **Claud
 | 4 | Deep Review | slot 4 | `/mode-deep-review` | Up to three rounds of independent review and local fixes. Prefers a different-model reviewer. |
 | 5 | Council | slot 5 | `/mode-council` | Up to three independent read-only perspectives and a recommendation. |
 | 6 | Resume | slot 6 | `/mode-resume` | Recover and continue the last unfinished local objective. |
+| 7 | Find 10x | slot 7 | `/mode-10x` | Investigate a possible 10x runtime speedup and verify gains on a representative workload. |
+
+Find 10x is a standalone prompt. Run it in context or specify a workload, for example `/mode-10x CSV import` in Claude Code.
 
 Each skill can also be called directly: `$council` in Codex, `/council` in Claude Code.
 

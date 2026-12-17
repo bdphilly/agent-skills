@@ -1,0 +1,3 @@
+interface:
+  display_name: "Merge to Main"
+  short_description: "Merge worktree branches or push existing commits with T3 Luna support"

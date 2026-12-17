@@ -1,6 +1,6 @@
 # Agent presets
 
-Seven work modes and seven reusable skills that work in both **Codex** and **Claude Code**. The repo holds no account data or project history.
+Seven work modes and eight reusable skills that work in both **Codex** and **Claude Code**. The repo holds no account data or project history.
 
 | # | Mode | Codex | Claude Code | Behavior |
 | --- | --- | --- | --- | --- |
@@ -15,6 +15,10 @@ Seven work modes and seven reusable skills that work in both **Codex** and **Cla
 Find 10x is a standalone prompt. Run it in context or specify a workload, for example `/mode-10x CSV import` in Claude Code.
 
 Each skill can also be called directly: `$council` in Codex, `/council` in Claude Code.
+
+Use `$merge-to-main` in Codex or `/merge-to-main` in Claude Code. Specify a branch to limit the merge. On the default branch, the full workflow considers all unmerged worktrees. A push-only request skips commits and merges.
+
+In T3, the skill delegates routine Git operations to Luna and returns conflicts and failed checks to the parent thread. It asks before substituting another model if Luna is unavailable. Outside T3, the current agent runs the workflow directly.
 
 ## Install
 

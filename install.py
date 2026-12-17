@@ -1,4 +1,4 @@
-"""Install the seven presets and seven skills for Codex, Claude Code, or both."""
+"""Install the seven presets and eight skills for Codex, Claude Code, or both."""
 import argparse
 import hashlib
 import os
@@ -11,7 +11,7 @@ if sys.version_info < (3, 11):
 import tomllib
 
 ROOT = Path(__file__).resolve().parent
-NAMES = ("keep-going", "supervisor", "worker", "reviewer", "deep-review", "council", "resume-work")
+NAMES = ("keep-going", "supervisor", "worker", "reviewer", "deep-review", "council", "resume-work", "merge-to-main")
 COMMANDS = ("mode-autonomous", "mode-swarm", "mode-backlog", "mode-deep-review", "mode-council", "mode-resume", "mode-10x")
 # Unmodified SKILL.md files from earlier releases can be upgraded in place.
 ORIGINAL = {
@@ -117,7 +117,7 @@ def install(target, home, preview):
     label = "Codex" if target == "codex" else "Claude Code"
     print(f"{label} home:", home)
     if not updates:
-        print("All seven presets and seven skills are already installed.")
+        print("All seven presets and eight skills are already installed.")
         return
     for rel, (before, _) in updates.items():
         print("Update" if before is not None else "Add", rel)
